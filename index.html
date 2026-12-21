@@ -23,6 +23,10 @@
       property="og:description"
       content="Abhijit Borade is a technology leader focused on engineering execution, architecture, and AI."
     />
+    <meta property="og:image" content="https://abhijitborade.com/assets/og/home.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Abhijit Borade - Technology Leader" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Abhijit Borade - Technology Leader" />
     <meta
@@ -2553,7 +2557,7 @@
         if (!hero || !title || !letterEls.length) return;
         if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-        const MATTER_SRC = "https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js";
+        const MATTER_SRC = "/assets/js/matter.min.js"; // self-hosted (matter-js 0.19.0, MIT)
         const MAX_SPEED = 40;
         const MAX_AWAY_MS = 12000;
         const REST_BEFORE_RETURN = 150; // frames resting (~2.5s) before heading home

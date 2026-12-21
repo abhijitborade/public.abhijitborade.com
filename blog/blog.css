@@ -777,3 +777,52 @@ html:not(.js) .chips {
   font-family: var(--display);
   border-bottom: 1.5px solid var(--ink);
 }
+
+/* 404 page. */
+.notfound .article {
+  padding-block: clamp(4rem, 12vw, 9rem);
+}
+
+.notfound-code {
+  margin: 0 0 0.5rem;
+  background: var(--tint);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-size: clamp(4rem, 14vw, 8rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.notfound-text {
+  margin: 0 0 2rem;
+  color: var(--ink-soft);
+  font-size: 1.15rem;
+}
+
+.notfound-btn {
+  display: inline-flex;
+  padding: 0.75rem 1.4rem;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--bg);
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 160ms ease;
+}
+
+.notfound-btn:hover {
+  transform: translateY(-2px);
+}
+
+.notfound-btn:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+:root[data-theme="dark"] .notfound-btn {
+  background: var(--tint);
+  color: var(--on-tint);
+}
