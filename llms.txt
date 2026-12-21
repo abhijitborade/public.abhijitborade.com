@@ -4,18 +4,29 @@
 
 ## About
 
-Abhijit Borade is a technology leader based in Pune, India. His work spans engineering, architecture, products, teams, AI, and emerging technology.
+Abhijit Borade is a technology leader based in Pune, India, responsible for engineering execution at Angular Minds. His work spans architecture, engineering standards, technical decision-making, hiring, mentoring, and AI, and he actively builds AI-powered tools and applications.
 
-He has over a decade of experience in software engineering and technology leadership. He is interested in engineering judgment, technical trade-offs, leadership, AI, software, and technology.
+He has over a decade of experience, moving from software development and senior engineering leadership into technology directorship.
+
+## Writing
+
+He writes about engineering judgment, architecture and trade-offs, technical leadership, and AI. All posts: https://abhijitborade.com/blog/
+
+- [Generative AI Integration: Patterns, Architecture, Pitfalls](https://www.angularminds.com/blog/generative-ai-integration) (Angular Minds blog, 2026)
+- [Zustand vs Redux: A Head-to-Head Comparison](https://abhijitborade.com/blog/zustand-vs-redux/) (2023)
+- [Comparing TypeScript and Flow: Two Popular JavaScript Type Checkers](https://abhijitborade.com/blog/typescript-vs-flow/) (2023)
+- [The State of JavaScript: What's Trending in the Ecosystem](https://abhijitborade.com/blog/state-of-javascript/) (2023)
+- [Angular 14: Improved Testing Support with Jest](https://abhijitborade.com/blog/angular-14-jest/) (2022)
+- [The easiest way to create Wi-Fi hotspot on Windows PC](https://abhijitborade.com/blog/windows-wifi-hotspot/) (2016)
 
 ## Personal interests
 
-Beyond work, Abhijit is interested in gaming, music, solo motorcycle rides, road trips, cars, travel, gadgets, software, and technical rabbit holes.
+Gaming, music, rides and drives (motorcycles and cars), gadgets, YouTube, and understanding how things work.
 
 ## Links
 
 - Website: https://abhijitborade.com/
-- Blog: https://blog.abhijitborade.com/
+- Blog: https://abhijitborade.com/blog/
 - Angular Minds: https://www.angularminds.com/
 - LinkedIn: https://www.linkedin.com/in/abhijitborade/
 - Instagram: https://www.instagram.com/abhijit_borade/

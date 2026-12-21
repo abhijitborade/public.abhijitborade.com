@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta id="theme-color" name="theme-color" content="#f4f1ec" />
+    <meta name="author" content="Abhijit Borade" />
+    <meta name="description" content="If you&#x27;re building a website or app, and you want it to work smoothly for anyone using it. But as your project grows, keeping track of all the moving…" />
+    <link rel="canonical" href="https://abhijitborade.com/blog/zustand-vs-redux/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Abhijit Borade" />
+    <meta property="og:url" content="https://abhijitborade.com/blog/zustand-vs-redux/" />
+    <meta property="og:title" content="Zustand vs Redux: A Head-to-Head Comparison" />
+    <meta property="og:description" content="If you&#x27;re building a website or app, and you want it to work smoothly for anyone using it. But as your project grows, keeping track of all the moving…" />
+    <meta property="article:published_time" content="2023-08-20" />
+    <meta property="og:image" content="https://abhijitborade.com/blog/zustand-vs-redux/cover.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Zustand vs Redux: A Head-to-Head Comparison - Abhijit Borade</title>
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="https://0.gravatar.com/avatar/f70712e91b14b593efad03c52b49dd6a33c146f2ef4f44f1e1f4dfb6eb52dbf3?s=64" type="image/jpeg" sizes="64x64" />
+    <link rel="apple-touch-icon" href="https://0.gravatar.com/avatar/f70712e91b14b593efad03c52b49dd6a33c146f2ef4f44f1e1f4dfb6eb52dbf3?s=180" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Zustand vs Redux: A Head-to-Head Comparison",
+  "datePublished": "2023-08-20",
+  "dateModified": "2023-08-20",
+  "author": {
+    "@type": "Person",
+    "name": "Abhijit Borade",
+    "url": "https://abhijitborade.com/"
+  },
+  "mainEntityOfPage": "https://abhijitborade.com/blog/zustand-vs-redux/",
+  "url": "https://abhijitborade.com/blog/zustand-vs-redux/",
+  "image": "https://abhijitborade.com/blog/zustand-vs-redux/cover.jpg"
+}
+    </script>
+
+    <!-- Apply the saved or system theme before first paint to avoid a flash. -->
+    <script>
+      (() => {
+        let theme = null;
+        try {
+          theme = localStorage.getItem("theme");
+        } catch {}
+        if (theme !== "light" && theme !== "dark") {
+          theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        const root = document.documentElement;
+        root.dataset.theme = theme;
+        root.classList.add("js");
+      })();
+    </script>
+
+    <!-- Self-hosted heading font, fetched right away with the page. -->
+    <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+    <link rel="stylesheet" href="/blog/blog.css" />
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header class="header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/">
+          <img
+            src="https://0.gravatar.com/avatar/f70712e91b14b593efad03c52b49dd6a33c146f2ef4f44f1e1f4dfb6eb52dbf3?s=128"
+            alt=""
+            width="128"
+            height="128"
+          />
+          Abhijit Borade
+        </a>
+
+
+        <button class="theme-toggle" type="button" aria-label="Switch theme" aria-pressed="false">
+          <svg
+            class="theme-icon-sun"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" />
+            <path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" />
+            <path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" />
+            <path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" />
+            <path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+          <svg
+            class="theme-icon-moon"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+            />
+          </svg>
+        </button>
+
+        <button class="theme-hint" type="button" hidden>Turn off the lights?</button>
+      </div>
+    </header>
+
+    <main id="content" class="post-page">
+      <article class="wrap article">
+        <a class="back" href="/blog/"><span aria-hidden="true">←</span> Blog</a>
+        <p class="post-meta"><time datetime="2023-08-20">Aug 20, 2023</time></p>
+        <h1 class="article-title">Zustand vs Redux: A Head-to-Head Comparison</h1>
+        <div class="prose">
+<figure><img src="cover.jpg" alt="Zustand vs Redux" width="1200" height="627" /></figure>
+<p>If you're building a website or app, and you want it to work smoothly for anyone using it. But as your project grows, keeping track of all the moving parts, or 'state,' can get tricky. That's where state management tools like <a href="https://github.com/pmndrs/zustand">Zustand</a> and <a href="https://redux.js.org/">Redux</a> step in. They're like organisers for your app's thoughts and actions. In this blog, we're going to compare <a href="https://github.com/pmndrs/zustand">Zustand</a> and <a href="https://redux.js.org/">Redux</a> to see how they each tackle this task. By the end, you'll have a clearer idea of which one might be your go-to tool for keeping things running smoothly.</p>
+<p><a href="https://github.com/pmndrs/zustand">Zustand</a> and <a href="https://redux.js.org/">Redux</a> serve as state management tools built for React applications. They both follow the unidirectional data flow pattern, ensuring that changes in state move in a single direction, from the store to the components. Nevertheless, they diverge in important ways.</p>
+<p><a href="https://github.com/pmndrs/zustand">Zustand</a> stands out as a lightweight option which provides easy hooks for state management purposes. Its simplicity makes it a easier to grasp and implement, making it an ideal fit for smaller to mid-sized projects.</p>
+<p>On the other hand, <a href="https://redux.js.org/">Redux</a> takes a more intricate approach by utilising reducers to handle state. With its heightened complexity, <a href="https://redux.js.org/">Redux</a> shines in scenarios demanding more horsepower, making it a robust choice for extensive and intricate applications.</p>
+<p>The following table outlines the major differences between <a href="https://github.com/pmndrs/zustand">Zustand</a> and <a href="https://redux.js.org/">Redux</a>:</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Feature</th> <th><a href="https://github.com/pmndrs/zustand">Zustand</a></th> <th><a href="https://redux.js.org/">Redux</a></th></tr></thead>
+<tbody>
+<tr> <td>Size</td> <td>Smaller</td> <td>Larger</td> </tr>
+<tr> <td>Learning curve</td> <td>Easier</td> <td>More difficult</td> </tr>
+<tr> <td>Suitability</td> <td>Small and medium-sized applications</td> <td>Large and complex applications</td> </tr>
+<tr> <td>Features</td> <td>Hooks, immutable state, time travel debugging</td> <td>Reducers, immutable state, middleware, time travel debugging</td> </tr> </tbody> </table></div>
+<p>Ultimately, determining the most suitable state management library depends on your specific needs and requirements. If you're dealing with a small or medium-sized application and need a lightweight and easy-to-learn library, then <a href="https://github.com/pmndrs/zustand">Zustand</a> would be a good fit. On the other hand, if you're handling a large or complex application and require a more powerful library with additional features, then <a href="https://redux.js.org/">Redux</a> would be a solid choice.</p>
+<p>Additional factors to take into account while deciding between <a href="https://github.com/pmndrs/zustand">Zustand</a> and <a href="https://redux.js.org/">Redux</a> include:</p>
+<h3>Team's Experience</h3>
+<p>The familiarity your team possesses with state management libraries is pivotal. If your team is well-versed in <a href="https://redux.js.org/">Redux</a>, sticking with it might be seamless. Conversely, if your team is new to such libraries, the user-friendliness of <a href="https://github.com/pmndrs/zustand">Zustand</a> could be an advantage.</p>
+<h3>Application Size and Complexity</h3>
+<p>The dimensions of your project play a role. For small or medium-sized applications, <a href="https://github.com/pmndrs/zustand">Zustand</a> proves effective. In contrast, when dealing with larger, more intricate applications, <a href="https://redux.js.org/">Redux</a> may offer a stronger fit.</p>
+<h3>Personal Preferences</h3>
+<p>Personal inclinations matter. Some developers lean toward the straightforwardness of <a href="https://github.com/pmndrs/zustand">Zustand</a>, while others appreciate the versatility and potency of <a href="https://redux.js.org/">Redux</a>. Ultimately, the decision best aligned with your preferences will be the right one.</p>
+<p>Let's add some numbers to our comparison between <a href="https://github.com/pmndrs/zustand">Zustand</a> and <a href="https://redux.js.org/">Redux</a>! We're not just talking about features this time – we're using data to see what's popular.</p>
+<p>Ever wondered which library people have been looking up more over time? We've got the scoop from <a href="https://trends.google.com/trends/explore?q=zustand,redux">Google's data</a>. By checking how many searches were made for <a href="https://github.com/pmndrs/zustand">Zustand</a> and <a href="https://redux.js.org/">Redux</a>, we can figure out which one has been getting more attention lately. This helps us see which library is kind of a big deal right now.</p>
+<p><a href="https://trends.google.com/trends/explore?q=zustand,redux">See the comparison on Google Trends</a></p>
+<p>But hold on, there's more! We're also checking out which countries are super interested in these libraries. It's like a library world tour &mdash; we're seeing where people are curious about <a href="https://github.com/pmndrs/zustand">Zustand</a> and <a href="https://redux.js.org/">Redux</a>. It's pretty cool to see how different parts of the world are liking these libraries.</p>
+<p>In the end, picking between <a href="https://github.com/pmndrs/zustand">Zustand</a> and <a href="https://redux.js.org/">Redux</a> comes down to what your project needs and what you prefer. If you're after a simple solution for smaller tasks, go with <a href="https://github.com/pmndrs/zustand">Zustand</a> &mdash; it's got your back. On the other hand, if you're gearing up for big challenges, <a href="https://redux.js.org/">Redux</a> is like your reliable partner, ready to tackle the heavy lifting.</p>
+<p>So, whether you're taking the easy road with <a href="https://github.com/pmndrs/zustand">Zustand</a> or venturing into more complex territories with <a href="https://redux.js.org/">Redux</a>, remember that both libraries offer solid options for managing your app's state. It's your call – go for the ease of <a href="https://github.com/pmndrs/zustand">Zustand</a> or the power of <a href="https://redux.js.org/">Redux</a>, depending on what suits your journey best.</p>
+<p>Happy coding, and may your state management be as smooth as your favourite ride!</p>
+        </div>
+      </article>
+    </main>
+
+    <footer class="footer block">
+      <div class="wrap">
+        <p class="footer-label">Email</p>
+        <a class="footer-email" href="mailto:me@abhijitborade.com">me@abhijitborade.com</a>
+
+        <div class="footer-bar">
+          <span>&copy; <span id="year">2026</span> Abhijit Borade</span>
+          <nav class="footer-links" aria-label="Footer links">
+            <a href="/blog/" aria-current="page">Blog</a>
+            <a href="https://www.linkedin.com/in/abhijitborade/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://www.instagram.com/abhijit_borade/" target="_blank" rel="noreferrer">Instagram</a>
+            <a href="https://x.com/abhijitborade" target="_blank" rel="noreferrer">X</a>
+          </nav>
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/blog/blog.js" defer></script>
+  </body>
+</html>
