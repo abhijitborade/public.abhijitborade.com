@@ -33,31 +33,62 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Abhijit Borade",
-        "url": "https://abhijitborade.com/",
-        "jobTitle": "Director of Technology",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "Angular Minds",
-          "url": "https://www.angularminds.com/"
-        },
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Pune",
-          "addressRegion": "Maharashtra",
-          "addressCountry": "IN"
-        },
-        "knowsAbout": [
-          "Software engineering",
-          "Technology leadership",
-          "Software architecture",
-          "Artificial intelligence"
-        ],
-        "sameAs": [
-          "https://www.linkedin.com/in/abhijitborade/",
-          "https://www.instagram.com/abhijit_borade/",
-          "https://x.com/abhijitborade"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://abhijitborade.com/#website",
+            "url": "https://abhijitborade.com/",
+            "name": "Abhijit Borade",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://abhijitborade.com/#person"
+            }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://abhijitborade.com/#profile",
+            "url": "https://abhijitborade.com/",
+            "name": "Abhijit Borade - Technology Leader",
+            "isPartOf": {
+              "@id": "https://abhijitborade.com/#website"
+            },
+            "mainEntity": {
+              "@id": "https://abhijitborade.com/#person"
+            },
+            "inLanguage": "en"
+          },
+          {
+            "@type": "Person",
+            "name": "Abhijit Borade",
+            "url": "https://abhijitborade.com/",
+            "jobTitle": "Director of Technology",
+            "worksFor": {
+              "@type": "Organization",
+              "name": "Angular Minds",
+              "url": "https://www.angularminds.com/"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Pune",
+              "addressRegion": "Maharashtra",
+              "addressCountry": "IN"
+            },
+            "knowsAbout": [
+              "Software engineering",
+              "Technology leadership",
+              "Software architecture",
+              "Artificial intelligence"
+            ],
+            "sameAs": [
+              "https://www.linkedin.com/in/abhijitborade/",
+              "https://www.instagram.com/abhijit_borade/",
+              "https://x.com/abhijitborade"
+            ],
+            "@id": "https://abhijitborade.com/#person",
+            "image": "https://0.gravatar.com/avatar/f70712e91b14b593efad03c52b49dd6a33c146f2ef4f44f1e1f4dfb6eb52dbf3?s=512",
+            "description": "Abhijit Borade is a technology leader focused on engineering execution, architecture, and AI.",
+            "mainEntityOfPage": "https://abhijitborade.com/"
+          }
         ]
       }
     </script>
