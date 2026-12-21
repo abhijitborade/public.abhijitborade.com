@@ -1,10 +1,8 @@
-// Theme toggle, light-mode hint, scroll progress bar, footer year.
+// Theme toggle, scroll progress bar, footer year.
 (() => {
   const root = document.documentElement;
   const toggle = document.querySelector(".theme-toggle");
   const themeColor = document.getElementById("theme-color");
-  const hint = document.querySelector(".theme-hint");
-  let hintTimer = null;
 
   const sync = () => {
     const theme = root.dataset.theme === "dark" ? "dark" : "light";
@@ -16,35 +14,13 @@
     if (themeColor) themeColor.content = theme === "dark" ? "#17181b" : "#f4f1ec";
   };
 
-  function showHint() {
-    if (!hint) return;
-    clearTimeout(hintTimer);
-    hint.hidden = false;
-    requestAnimationFrame(() => hint.classList.add("is-shown"));
-  }
-
-  function hideHint() {
-    if (!hint || hint.hidden) return;
-    clearTimeout(hintTimer);
-    hint.classList.remove("is-shown");
-    setTimeout(() => { if (!hint.classList.contains("is-shown")) hint.hidden = true; }, 320);
-  }
-
   toggle?.addEventListener("click", () => {
     const next = root.dataset.theme === "dark" ? "light" : "dark";
     root.dataset.theme = next;
     try { localStorage.setItem("theme", next); } catch {}
     sync();
-    if (next === "dark") hideHint();
-    else showHint();
   });
   sync();
-
-  if (hint && toggle) {
-    hint.addEventListener("click", () => toggle.click());
-    // Stays up for as long as the page is in light mode.
-    setTimeout(() => { if (root.dataset.theme !== "dark") showHint(); }, 3500);
-  }
 
   const header = document.querySelector(".header");
   const updateProgress = () => {
@@ -56,4 +32,53 @@
 
   const year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
+})();
+
+// Blog list: filter by category with the chips; the address remembers it (#tag=Angular).
+(() => {
+  const chips = Array.from(document.querySelectorAll(".chip"));
+  const count = document.querySelector(".post-count");
+  const items = Array.from(document.querySelectorAll(".post-list li[data-tags]"));
+  const years = Array.from(document.querySelectorAll(".year"));
+  const clear = document.querySelector(".clear-filter");
+  if (!items.length || !chips.length) return;
+
+  const apply = (tag) => {
+    let shown = 0;
+    items.forEach((li) => {
+      const match = !tag || li.dataset.tags.split("|").includes(tag);
+      li.hidden = !match;
+      if (match) shown++;
+    });
+    // Hide years with no matching articles.
+    years.forEach((y) => { y.hidden = !y.querySelector("li[data-tags]:not([hidden])"); });
+    chips.forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.tag === tag)));
+    // Count only while a category is selected.
+    if (count) {
+      count.hidden = !tag;
+      count.textContent = tag ? `${shown} article${shown === 1 ? "" : "s"} in ${tag}` : "";
+    }
+    if (clear) clear.hidden = !tag;
+  };
+
+  const fromHash = () => {
+    const m = /tag=([^&]+)/.exec(location.hash);
+    const tag = m ? decodeURIComponent(m[1]) : "";
+    return chips.some((c) => c.dataset.tag === tag) ? tag : "";
+  };
+
+  chips.forEach((c) =>
+    c.addEventListener("click", () => {
+      // Clicking the active category again clears the filter.
+      const tag = c.getAttribute("aria-pressed") === "true" ? "" : c.dataset.tag;
+      apply(tag);
+      history.replaceState(null, "", tag ? `#tag=${encodeURIComponent(tag)}` : location.pathname);
+    })
+  );
+  clear?.addEventListener("click", () => {
+    apply("");
+    history.replaceState(null, "", location.pathname);
+  });
+  window.addEventListener("hashchange", () => apply(fromHash()));
+  apply(fromHash());
 })();

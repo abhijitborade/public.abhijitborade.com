@@ -12,12 +12,31 @@ He has over a decade of experience, moving from software development and senior 
 
 He writes about engineering judgment, architecture and trade-offs, technical leadership, and AI. All posts: https://abhijitborade.com/blog/
 
-- [Generative AI Integration: Patterns, Architecture, Pitfalls](https://www.angularminds.com/blog/generative-ai-integration) (Angular Minds blog, 2026)
-- [Zustand vs Redux: A Head-to-Head Comparison](https://abhijitborade.com/blog/zustand-vs-redux/) (2023)
-- [Comparing TypeScript and Flow: Two Popular JavaScript Type Checkers](https://abhijitborade.com/blog/typescript-vs-flow/) (2023)
-- [The State of JavaScript: What's Trending in the Ecosystem](https://abhijitborade.com/blog/state-of-javascript/) (2023)
-- [Angular 14: Improved Testing Support with Jest](https://abhijitborade.com/blog/angular-14-jest/) (2022)
-- [The easiest way to create Wi-Fi hotspot on Windows PC](https://abhijitborade.com/blog/windows-wifi-hotspot/) (2016)
+- [Zustand vs Redux: A Head-to-Head Comparison](https://abhijitborade.com/blog/zustand-vs-redux/) (Aug 2023)
+- [Comparing TypeScript and Flow: Two Popular JavaScript Type Checkers](https://abhijitborade.com/blog/typescript-vs-flow/) (Jan 2023)
+- [The State of JavaScript: What's Trending in the Ecosystem](https://abhijitborade.com/blog/state-of-javascript/) (Jan 2023)
+- [Angular 14: Improved Testing Support with Jest](https://abhijitborade.com/blog/angular-14-jest/) (Aug 2022)
+- [The easiest way to create Wi-Fi hotspot on Windows PC](https://abhijitborade.com/blog/windows-wifi-hotspot/) (Feb 2016)
+
+## Articles on Angular Minds
+
+Articles he wrote for the Angular Minds blog:
+
+- [Generative AI Integration: Patterns, Architecture, Pitfalls](https://www.angularminds.com/blog/generative-ai-integration) (Dec 2026)
+- [Best Backend Frameworks in 2027: Which One Fits Your Project](https://www.angularminds.com/blog/best-backend-frameworks) (Dec 2026)
+- [Web Development Stack Guide: Which Stack Fits Which Project](https://www.angularminds.com/blog/top-web-development-stack-for-developers) (Dec 2026)
+- [Best Front End Frameworks in 2027: Which One Fits Your Project](https://www.angularminds.com/blog/best-front-end-frameworks) (Dec 2026)
+- [Angular Micro Frontends with Module Federation: A Practical Guide](https://www.angularminds.com/blog/how-to-build-micro-front-ends-using-module-federation-in-angular) (Dec 2026)
+- [Flutter vs React Native: How to Choose for Your Next App](https://www.angularminds.com/blog/comparison-between-flutter-vs-react-native-for-mobile-app-development) (Dec 2026)
+- [Multi-Cloud Architecture Explained: A Practical Guide](https://www.angularminds.com/blog/multi-cloud-architecture) (Dec 2026)
+- [How to Build HIPAA-Compliant Software, Step by Step](https://www.angularminds.com/blog/hipaa-compliant-software-development) (Dec 2026)
+- [AI Development Cost in 2027: Estimates by Project Type](https://www.angularminds.com/blog/ai-development-cost) (Dec 2026)
+- [React vs Angular vs Vue in 2027: Which One Should You Choose?](https://www.angularminds.com/blog/comparison-between-angular-vs-react-vs-vue) (Nov 2026)
+- [AI MVP Development: How to Build an AI MVP, Step by Step](https://www.angularminds.com/blog/ai-mvp-development) (Nov 2026)
+- [Software Development Cost in 2027: Budget Ranges by Project Type](https://www.angularminds.com/blog/software-development-cost) (Nov 2026)
+- [Svelte vs React: Which to Choose for Your Next Project](https://www.angularminds.com/blog/svelte-vs-react) (Aug 2026)
+- [Top 10 AI Tools for Businesses in 2026](https://www.angularminds.com/blog/top-10-ai-tools-for-businesses-2026) (Jun 2026)
+- [Angular 17 New Features for Modern Web Development!](https://www.angularminds.com/blog/angular-17-new-features) (Dec 2025)
 
 ## Personal interests
 

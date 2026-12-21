@@ -92,51 +92,210 @@
             />
           </svg>
         </button>
-
-        <button class="theme-hint" type="button" hidden>Turn off the lights?</button>
       </div>
     </header>
     <main id="content" class="blog">
       <div class="wrap">
-        <h1 class="blog-title">Blog</h1>
-        <ol class="post-list">
-          <li>
-            <a class="post" href="https://www.angularminds.com/blog/generative-ai-integration" target="_blank" rel="noreferrer">
-              <span class="post-meta">Angular Minds blog · <time datetime="2026-12-19">Dec 19, 2026</time></span>
-              <span class="post-title"><span class="post-title-text">Generative AI Integration: Patterns, Architecture, Pitfalls</span><span class="arrow" aria-hidden="true">↗</span></span>
-            </a>
-          </li>
-          <li>
-            <a class="post" href="/blog/zustand-vs-redux/">
-              <span class="post-meta"><time datetime="2023-08-20">Aug 20, 2023</time></span>
-              <span class="post-title"><span class="post-title-text">Zustand vs Redux: A Head-to-Head Comparison</span></span>
-            </a>
-          </li>
-          <li>
-            <a class="post" href="/blog/typescript-vs-flow/">
-              <span class="post-meta"><time datetime="2023-01-15">Jan 15, 2023</time></span>
-              <span class="post-title"><span class="post-title-text">Comparing TypeScript and Flow: Two Popular JavaScript Type Checkers</span></span>
-            </a>
-          </li>
-          <li>
-            <a class="post" href="/blog/state-of-javascript/">
-              <span class="post-meta"><time datetime="2023-01-01">Jan 1, 2023</time></span>
-              <span class="post-title"><span class="post-title-text">The State of JavaScript: What&#x27;s Trending in the Ecosystem</span></span>
-            </a>
-          </li>
-          <li>
-            <a class="post" href="/blog/angular-14-jest/">
-              <span class="post-meta"><time datetime="2022-08-24">Aug 24, 2022</time></span>
-              <span class="post-title"><span class="post-title-text">Angular 14: Improved Testing Support with Jest</span></span>
-            </a>
-          </li>
-          <li>
-            <a class="post" href="/blog/windows-wifi-hotspot/">
-              <span class="post-meta"><time datetime="2016-02-21">Feb 21, 2016</time></span>
-              <span class="post-title"><span class="post-title-text">The easiest way to create Wi-Fi hotspot on Windows PC</span></span>
-            </a>
-          </li>
-        </ol>
+        <div class="blog-head">
+          <h1 class="blog-title">Blog</h1>
+          <p class="post-count" aria-live="polite" hidden></p>
+          <button type="button" class="clear-filter" hidden><span aria-hidden="true">×</span> Show all</button>
+        </div>
+        <div class="chips" role="group" aria-label="Filter by category">
+          <button type="button" class="chip" data-tag="" aria-pressed="true">All</button>
+          <span class="chip-sep" aria-hidden="true"></span>
+          <button type="button" class="chip" data-tag="AI" aria-pressed="false">AI</button>
+          <button type="button" class="chip" data-tag="Angular" aria-pressed="false">Angular</button>
+          <button type="button" class="chip" data-tag="Backend" aria-pressed="false">Backend</button>
+          <button type="button" class="chip" data-tag="Cloud" aria-pressed="false">Cloud</button>
+          <button type="button" class="chip" data-tag="DevOps" aria-pressed="false">DevOps</button>
+          <button type="button" class="chip" data-tag="Flutter" aria-pressed="false">Flutter</button>
+          <button type="button" class="chip" data-tag="Generative AI" aria-pressed="false">Generative AI</button>
+          <button type="button" class="chip" data-tag="Healthcare" aria-pressed="false">Healthcare</button>
+          <button type="button" class="chip" data-tag="JavaScript" aria-pressed="false">JavaScript</button>
+          <button type="button" class="chip" data-tag="Mobile" aria-pressed="false">Mobile</button>
+          <button type="button" class="chip" data-tag=".NET" aria-pressed="false">.NET</button>
+          <button type="button" class="chip" data-tag="Networking" aria-pressed="false">Networking</button>
+          <button type="button" class="chip" data-tag="Node.js" aria-pressed="false">Node.js</button>
+          <button type="button" class="chip" data-tag="Python" aria-pressed="false">Python</button>
+          <button type="button" class="chip" data-tag="React" aria-pressed="false">React</button>
+          <button type="button" class="chip" data-tag="React Native" aria-pressed="false">React Native</button>
+          <button type="button" class="chip" data-tag="SAAS" aria-pressed="false">SAAS</button>
+          <button type="button" class="chip" data-tag="State management" aria-pressed="false">State management</button>
+          <button type="button" class="chip" data-tag="Svelte" aria-pressed="false">Svelte</button>
+          <button type="button" class="chip" data-tag="Testing" aria-pressed="false">Testing</button>
+          <button type="button" class="chip" data-tag="TypeScript" aria-pressed="false">TypeScript</button>
+          <button type="button" class="chip" data-tag="Vue.js" aria-pressed="false">Vue.js</button>
+          <button type="button" class="chip" data-tag="Website" aria-pressed="false">Website</button>
+          <button type="button" class="chip" data-tag="Windows" aria-pressed="false">Windows</button>
+        </div>
+        <div class="archive">
+          <section class="year" aria-labelledby="y2026">
+            <h2 class="year-title" id="y2026">2026</h2>
+            <ul class="post-list">
+              <li data-tags="AI|Generative AI">
+                <a class="post" href="https://www.angularminds.com/blog/generative-ai-integration" target="_blank" rel="noreferrer">
+                  <time class="post-date" datetime="2026-12-19">Dec 19</time>
+                  <span class="post-title"><span class="post-title-text">Generative AI Integration: Patterns, Architecture, Pitfalls</span><span class="arrow" aria-hidden="true">↗</span></span>
+                  <span class="post-detail">11 min read · Angular Minds</span>
+                </a>
+              </li>
+              <li data-tags="Backend|Node.js|Python|.NET">
+                <a class="post" href="https://www.angularminds.com/blog/best-backend-frameworks" target="_blank" rel="noreferrer">
+                  <time class="post-date" datetime="2026-12-17">Dec 17</time>
+                  <span class="post-title"><span class="post-title-text">Best Backend Frameworks in 2027: Which One Fits Your Project</span><span class="arrow" aria-hidden="true">↗</span></span>
+                  <span class="post-detail">14 min read · Angular Minds</span>
+                </a>
+              </li>
+              <li data-tags="Website">
+                <a class="post" href="https://www.angularminds.com/blog/top-web-development-stack-for-developers" target="_blank" rel="noreferrer">
+                  <time class="post-date" datetime="2026-12-14">Dec 14</time>
+                  <span class="post-title"><span class="post-title-text">Web Development Stack Guide: Which Stack Fits Which Project</span><span class="arrow" aria-hidden="true">↗</span></span>
+                  <span class="post-detail">10 min read · Angular Minds</span>
+                </a>
+              </li>
+              <li data-tags="Angular|JavaScript|React|Vue.js|Svelte">
+                <a class="post" href="https://www.angularminds.com/blog/best-front-end-frameworks" target="_blank" rel="noreferrer">
+                  <time class="post-date" datetime="2026-12-08">Dec 8</time>
+                  <span class="post-title"><span class="post-title-text">Best Front End Frameworks in 2027: Which One Fits Your Project</span><span class="arrow" aria-hidden="true">↗</span></span>
+                  <span class="post-detail">11 min read · Angular Minds</span>
+                </a>
+              </li>
+              <li data-tags="Angular">
+                <a class="post" href="https://www.angularminds.com/blog/how-to-build-micro-front-ends-using-module-federation-in-angular" target="_blank" rel="noreferrer">
+                  <time class="post-date" datetime="2026-12-07">Dec 7</time>
+                  <span class="post-title"><span class="post-title-text">Angular Micro Frontends with Module Federation: A Practical Guide</span><span class="arrow" aria-hidden="true">↗</span></span>
+                  <span class="post-detail">10 min read · Angular Minds</span>
+                </a>
+              </li>
+              <li data-tags="Mobile|Flutter|React Native">
+                <a class="post" href="https://www.angularminds.com/blog/comparison-between-flutter-vs-react-native-for-mobile-app-development" target="_blank" rel="noreferrer">
+                  <time class="post-date" datetime="2026-12-04">Dec 4</time>
+                  <span class="post-title"><span class="post-title-text">Flutter vs React Native: How to Choose for Your Next App</span><span class="arrow" aria-hidden="true">↗</span></span>
+                  <span class="post-detail">11 min read · Angular Minds</span>
+                </a>
+              </li>
+              <li data-tags="DevOps|Cloud">
+                <a class="post" href="https://www.angularminds.com/blog/multi-cloud-architecture" target="_blank" rel="noreferrer">
+                  <time class="post-date" datetime="2026-12-03">Dec 3</time>
+                  <span class="post-title"><span class="post-title-text">Multi-Cloud Architecture Explained: A Practical Guide</span><span class="arrow" aria-hidden="true">↗</span></span>
+                  <span class="post-detail">8 min read · Angular Minds</span>
+                </a>
+              </li>
+              <li data-tags="Mobile|Website|SAAS|Healthcare">
+                <a class="post" href="https://www.angularminds.com/blog/hipaa-compliant-software-development" target="_blank" rel="noreferrer">
+                  <time class="post-date" datetime="2026-12-02">Dec 2</time>
+                  <span class="post-title"><span class="post-title-text">How to Build HIPAA-Compliant Software, Step by Step</span><span class="arrow" aria-hidden="true">↗</span></span>
+                  <span class="post-detail">9 min read · Angular Minds</span>
+                </a>
+              </li>
+              <li data-tags="Generative AI|AI">
+                <a class="post" href="https://www.angularminds.com/blog/ai-development-cost" target="_blank" rel="noreferrer">
+                  <time class="post-date" datetime="2026-12-01">Dec 1</time>
+                  <span class="post-title"><span class="post-title-text">AI Development Cost in 2027: Estimates by Project Type</span><span class="arrow" aria-hidden="true">↗</span></span>
+                  <span class="post-detail">9 min read · Angular Minds</span>
+                </a>
+              </li>
+              <li data-tags="Angular|React|Vue.js">
+                <a class="post" href="https://www.angularminds.com/blog/comparison-between-angular-vs-react-vs-vue" target="_blank" rel="noreferrer">
+                  <time class="post-date" datetime="2026-11-30">Nov 30</time>
+                  <span class="post-title"><span class="post-title-text">React vs Angular vs Vue in 2027: Which One Should You Choose?</span><span class="arrow" aria-hidden="true">↗</span></span>
+                  <span class="post-detail">11 min read · Angular Minds</span>
+                </a>
+              </li>
+              <li data-tags="Generative AI|AI">
+                <a class="post" href="https://www.angularminds.com/blog/ai-mvp-development" target="_blank" rel="noreferrer">
+                  <time class="post-date" datetime="2026-11-29">Nov 29</time>
+                  <span class="post-title"><span class="post-title-text">AI MVP Development: How to Build an AI MVP, Step by Step</span><span class="arrow" aria-hidden="true">↗</span></span>
+                  <span class="post-detail">7 min read · Angular Minds</span>
+                </a>
+              </li>
+              <li data-tags="Website|Mobile">
+                <a class="post" href="https://www.angularminds.com/blog/software-development-cost" target="_blank" rel="noreferrer">
+                  <time class="post-date" datetime="2026-11-27">Nov 27</time>
+                  <span class="post-title"><span class="post-title-text">Software Development Cost in 2027: Budget Ranges by Project Type</span><span class="arrow" aria-hidden="true">↗</span></span>
+                  <span class="post-detail">10 min read · Angular Minds</span>
+                </a>
+              </li>
+              <li data-tags="Svelte|React">
+                <a class="post" href="https://www.angularminds.com/blog/svelte-vs-react" target="_blank" rel="noreferrer">
+                  <time class="post-date" datetime="2026-08-05">Aug 5</time>
+                  <span class="post-title"><span class="post-title-text">Svelte vs React: Which to Choose for Your Next Project</span><span class="arrow" aria-hidden="true">↗</span></span>
+                  <span class="post-detail">10 min read · Angular Minds</span>
+                </a>
+              </li>
+              <li data-tags="AI|Generative AI">
+                <a class="post" href="https://www.angularminds.com/blog/top-10-ai-tools-for-businesses-2026" target="_blank" rel="noreferrer">
+                  <time class="post-date" datetime="2026-06-15">Jun 15</time>
+                  <span class="post-title"><span class="post-title-text">Top 10 AI Tools for Businesses in 2026</span><span class="arrow" aria-hidden="true">↗</span></span>
+                  <span class="post-detail">13 min read · Angular Minds</span>
+                </a>
+              </li>
+            </ul>
+          </section>
+          <section class="year" aria-labelledby="y2025">
+            <h2 class="year-title" id="y2025">2025</h2>
+            <ul class="post-list">
+              <li data-tags="Angular">
+                <a class="post" href="https://www.angularminds.com/blog/angular-17-new-features" target="_blank" rel="noreferrer">
+                  <time class="post-date" datetime="2025-12-05">Dec 5</time>
+                  <span class="post-title"><span class="post-title-text">Angular 17 New Features for Modern Web Development!</span><span class="arrow" aria-hidden="true">↗</span></span>
+                  <span class="post-detail">12 min read · Angular Minds</span>
+                </a>
+              </li>
+            </ul>
+          </section>
+          <section class="year" aria-labelledby="y2023">
+            <h2 class="year-title" id="y2023">2023</h2>
+            <ul class="post-list">
+              <li data-tags="React|State management">
+                <a class="post" href="/blog/zustand-vs-redux/">
+                  <time class="post-date" datetime="2023-08-20">Aug 20</time>
+                  <span class="post-title"><span class="post-title-text">Zustand vs Redux: A Head-to-Head Comparison</span></span>
+                  <span class="post-detail">4 min read</span>
+                </a>
+              </li>
+              <li data-tags="TypeScript|JavaScript">
+                <a class="post" href="/blog/typescript-vs-flow/">
+                  <time class="post-date" datetime="2023-01-15">Jan 15</time>
+                  <span class="post-title"><span class="post-title-text">Comparing TypeScript and Flow: Two Popular JavaScript Type Checkers</span></span>
+                  <span class="post-detail">4 min read</span>
+                </a>
+              </li>
+              <li data-tags="JavaScript">
+                <a class="post" href="/blog/state-of-javascript/">
+                  <time class="post-date" datetime="2023-01-01">Jan 1</time>
+                  <span class="post-title"><span class="post-title-text">The State of JavaScript: What&#x27;s Trending in the Ecosystem</span></span>
+                  <span class="post-detail">4 min read</span>
+                </a>
+              </li>
+            </ul>
+          </section>
+          <section class="year" aria-labelledby="y2022">
+            <h2 class="year-title" id="y2022">2022</h2>
+            <ul class="post-list">
+              <li data-tags="Angular|Testing">
+                <a class="post" href="/blog/angular-14-jest/">
+                  <time class="post-date" datetime="2022-08-24">Aug 24</time>
+                  <span class="post-title"><span class="post-title-text">Angular 14: Improved Testing Support with Jest</span></span>
+                  <span class="post-detail">2 min read</span>
+                </a>
+              </li>
+            </ul>
+          </section>
+          <section class="year" aria-labelledby="y2016">
+            <h2 class="year-title" id="y2016">2016</h2>
+            <ul class="post-list">
+              <li data-tags="Windows|Networking">
+                <a class="post" href="/blog/windows-wifi-hotspot/">
+                  <time class="post-date" datetime="2016-02-21">Feb 21</time>
+                  <span class="post-title"><span class="post-title-text">The easiest way to create Wi-Fi hotspot on Windows PC</span></span>
+                  <span class="post-detail">2 min read</span>
+                </a>
+              </li>
+            </ul>
+          </section>
+        </div>
       </div>
     </main>
 
