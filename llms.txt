@@ -22,6 +22,7 @@ He writes about engineering judgment, architecture and trade-offs, technical lea
 
 Articles he wrote for the Angular Minds blog:
 
+- [Best Vector Database: How to Choose Between pgvector, Pinecone, Qdrant and More](https://www.angularminds.com/blog/best-vector-database) (Dec 2026)
 - [Generative AI Integration: Patterns, Architecture, Pitfalls](https://www.angularminds.com/blog/generative-ai-integration) (Dec 2026)
 - [Best Backend Frameworks in 2027: Which One Fits Your Project](https://www.angularminds.com/blog/best-backend-frameworks) (Dec 2026)
 - [Web Development Stack Guide: Which Stack Fits Which Project](https://www.angularminds.com/blog/top-web-development-stack-for-developers) (Dec 2026)
